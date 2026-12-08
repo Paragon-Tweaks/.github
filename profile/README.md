@@ -26,7 +26,7 @@ We build the tools we wanted for our own gaming and streaming setups, then relea
 
 ### [Moonlight OBS](https://github.com/Paragon-Tweaks/moonlight-obs)
 
-[![Latest Release](https://img.shields.io/badge/Release-v0.2.1-2ea043?style=flat-square&labelColor=111111)](https://github.com/Paragon-Tweaks/moonlight-obs/releases/latest)
+[![Latest Release](https://raw.githubusercontent.com/Paragon-Tweaks/.github/main/assets/badge-moonlight-obs.svg)](https://github.com/Paragon-Tweaks/moonlight-obs/releases/latest)
 [![License](https://img.shields.io/badge/License-GPLv3-1f1f1f?style=flat-square&labelColor=111111)](https://github.com/Paragon-Tweaks/moonlight-obs/blob/main/LICENSE)
 ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-31.1%20%2F%2032%20%2F%2033-1f1f1f?style=flat-square&labelColor=111111)
 
@@ -36,7 +36,7 @@ Stream your Gaming PC straight into OBS Studio on your Streaming PC over your lo
 
 ### [Audio Lock](https://github.com/Paragon-Tweaks/audio-lock)
 
-[![Latest Release](https://img.shields.io/badge/Release-v0.1.1-2ea043?style=flat-square&labelColor=111111)](https://github.com/Paragon-Tweaks/audio-lock/releases/latest)
+[![Latest Release](https://raw.githubusercontent.com/Paragon-Tweaks/.github/main/assets/badge-audio-lock.svg)](https://github.com/Paragon-Tweaks/audio-lock/releases/latest)
 [![License](https://img.shields.io/badge/License-GPLv3-1f1f1f?style=flat-square&labelColor=111111)](https://github.com/Paragon-Tweaks/audio-lock/blob/main/LICENSE)
 ![Binary Size](https://img.shields.io/badge/Binary%20Size-1.49%20MB-1f1f1f?style=flat-square&labelColor=111111)
 
